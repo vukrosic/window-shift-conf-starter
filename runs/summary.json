@@ -1,0 +1,734 @@
+{
+ "settings": {
+  "D": {
+   "desc": "window 32, 0.13M params, 126k tokens",
+   "params": 125720,
+   "fresh_loss": 4.76764,
+   "modes": {
+    "same windows": [
+     {
+      "E": 1.0,
+      "loss": 4.76764,
+      "excess": 0.0,
+      "lr": 0.009166,
+      "n": 6,
+      "edge": false
+     },
+     {
+      "E": 2.0,
+      "loss": 4.89375,
+      "excess": 0.1261,
+      "lr": 0.009166,
+      "n": 6,
+      "edge": false
+     },
+     {
+      "E": 3.0,
+      "loss": 4.99718,
+      "excess": 0.2295,
+      "lr": 0.007942,
+      "n": 6,
+      "edge": false
+     },
+     {
+      "E": 4.0,
+      "loss": 5.11429,
+      "excess": 0.3466,
+      "lr": 0.005371,
+      "n": 6,
+      "edge": false
+     },
+     {
+      "E": 5.0,
+      "loss": 5.23655,
+      "excess": 0.4689,
+      "lr": 0.003965,
+      "n": 6,
+      "edge": false
+     },
+     {
+      "E": 6.0,
+      "loss": 5.40537,
+      "excess": 0.6377,
+      "lr": 0.003094,
+      "n": 6,
+      "edge": false
+     },
+     {
+      "E": 8.0,
+      "loss": 5.56867,
+      "excess": 0.801,
+      "lr": 0.002959,
+      "n": 6,
+      "edge": false
+     },
+     {
+      "E": 12.0,
+      "loss": 5.81026,
+      "excess": 1.0426,
+      "lr": 0.001705,
+      "n": 6,
+      "edge": false
+     }
+    ],
+    "new cut each epoch": [
+     {
+      "E": 2.0,
+      "loss": 4.88841,
+      "excess": 0.1208,
+      "lr": 0.009192,
+      "n": 6,
+      "edge": false,
+      "same_cost_epochs": 1.94,
+      "epochs_gained": 0.06,
+      "worth": 1.03
+     },
+     {
+      "E": 4.0,
+      "loss": 5.07946,
+      "excess": 0.3118,
+      "lr": 0.005374,
+      "n": 6,
+      "edge": false,
+      "same_cost_epochs": 3.67,
+      "epochs_gained": 0.33,
+      "worth": 1.089
+     },
+     {
+      "E": 8.0,
+      "loss": 5.4923,
+      "excess": 0.7247,
+      "lr": 0.00297,
+      "n": 6,
+      "edge": false,
+      "same_cost_epochs": 6.99,
+      "epochs_gained": 1.01,
+      "worth": 1.144
+     },
+     {
+      "E": 12.0,
+      "loss": 5.6924,
+      "excess": 0.9248,
+      "lr": 0.0024,
+      "n": 6,
+      "edge": false,
+      "same_cost_epochs": 9.85,
+      "epochs_gained": 2.15,
+      "worth": 1.219
+     }
+    ]
+   }
+  },
+  "A": {
+   "desc": "window 64, 0.13M params, 126k tokens",
+   "params": 125720,
+   "fresh_loss": 4.76681,
+   "modes": {
+    "same windows": [
+     {
+      "E": 1.0,
+      "loss": 4.76681,
+      "excess": 0.0,
+      "lr": 0.012962,
+      "n": 14,
+      "edge": false
+     },
+     {
+      "E": 2.0,
+      "loss": 4.90848,
+      "excess": 0.1417,
+      "lr": 0.009166,
+      "n": 14,
+      "edge": false
+     },
+     {
+      "E": 3.0,
+      "loss": 5.02499,
+      "excess": 0.2582,
+      "lr": 0.005616,
+      "n": 6,
+      "edge": false
+     },
+     {
+      "E": 4.0,
+      "loss": 5.12008,
+      "excess": 0.3533,
+      "lr": 0.005371,
+      "n": 17,
+      "edge": false
+     },
+     {
+      "E": 5.0,
+      "loss": 5.23787,
+      "excess": 0.4711,
+      "lr": 0.003965,
+      "n": 6,
+      "edge": false
+     },
+     {
+      "E": 6.0,
+      "loss": 5.4045,
+      "excess": 0.6377,
+      "lr": 0.003094,
+      "n": 6,
+      "edge": false
+     },
+     {
+      "E": 8.0,
+      "loss": 5.54854,
+      "excess": 0.7817,
+      "lr": 0.002573,
+      "n": 13,
+      "edge": false
+     },
+     {
+      "E": 12.0,
+      "loss": 5.79619,
+      "excess": 1.0294,
+      "lr": 0.001705,
+      "n": 6,
+      "edge": false
+     },
+     {
+      "E": 16.0,
+      "loss": 5.95186,
+      "excess": 1.185,
+      "lr": 0.001418,
+      "n": 7,
+      "edge": false
+     }
+    ],
+    "new cut each epoch": [
+     {
+      "E": 1.0,
+      "loss": 4.76811,
+      "excess": 0.0013,
+      "lr": 0.009722,
+      "n": 6,
+      "edge": false
+     },
+     {
+      "E": 2.0,
+      "loss": 4.89408,
+      "excess": 0.1273,
+      "lr": 0.009722,
+      "n": 6,
+      "edge": false,
+      "same_cost_epochs": 1.86,
+      "epochs_gained": 0.14,
+      "worth": 1.073
+     },
+     {
+      "E": 3.0,
+      "loss": 5.00713,
+      "excess": 0.2403,
+      "lr": 0.005957,
+      "n": 8,
+      "edge": false,
+      "same_cost_epochs": 2.82,
+      "epochs_gained": 0.18,
+      "worth": 1.064
+     },
+     {
+      "E": 4.0,
+      "loss": 5.09858,
+      "excess": 0.3318,
+      "lr": 0.005696,
+      "n": 6,
+      "edge": false,
+      "same_cost_epochs": 3.75,
+      "epochs_gained": 0.25,
+      "worth": 1.067
+     },
+     {
+      "E": 5.0,
+      "loss": 5.2059,
+      "excess": 0.4391,
+      "lr": 0.004205,
+      "n": 6,
+      "edge": false,
+      "same_cost_epochs": 4.71,
+      "epochs_gained": 0.29,
+      "worth": 1.062
+     },
+     {
+      "E": 6.0,
+      "loss": 5.3481,
+      "excess": 0.5813,
+      "lr": 0.004641,
+      "n": 6,
+      "edge": false,
+      "same_cost_epochs": 5.64,
+      "epochs_gained": 0.36,
+      "worth": 1.064
+     },
+     {
+      "E": 8.0,
+      "loss": 5.47337,
+      "excess": 0.7066,
+      "lr": 0.003138,
+      "n": 7,
+      "edge": false,
+      "same_cost_epochs": 6.88,
+      "epochs_gained": 1.12,
+      "worth": 1.162
+     },
+     {
+      "E": 12.0,
+      "loss": 5.68918,
+      "excess": 0.9224,
+      "lr": 0.001808,
+      "n": 6,
+      "edge": false,
+      "same_cost_epochs": 10.07,
+      "epochs_gained": 1.93,
+      "worth": 1.191
+     },
+     {
+      "E": 16.0,
+      "loss": 5.82248,
+      "excess": 1.0557,
+      "lr": 0.00198,
+      "n": 5,
+      "edge": false,
+      "same_cost_epochs": 12.6,
+      "epochs_gained": 3.4,
+      "worth": 1.27
+     }
+    ],
+    "two cuts": [
+     {
+      "E": 2.0,
+      "loss": 4.89164,
+      "excess": 0.1248,
+      "lr": 0.0097,
+      "n": 5,
+      "edge": false,
+      "same_cost_epochs": 1.84,
+      "epochs_gained": 0.16,
+      "worth": 1.086
+     },
+     {
+      "E": 4.0,
+      "loss": 5.09908,
+      "excess": 0.3323,
+      "lr": 0.0057,
+      "n": 5,
+      "edge": false,
+      "same_cost_epochs": 3.75,
+      "epochs_gained": 0.25,
+      "worth": 1.066
+     },
+     {
+      "E": 8.0,
+      "loss": 5.47537,
+      "excess": 0.7086,
+      "lr": 0.0031,
+      "n": 5,
+      "edge": false,
+      "same_cost_epochs": 6.91,
+      "epochs_gained": 1.09,
+      "worth": 1.157
+     },
+     {
+      "E": 12.0,
+      "loss": 5.70108,
+      "excess": 0.9343,
+      "lr": 0.0018,
+      "n": 5,
+      "edge": false,
+      "same_cost_epochs": 10.27,
+      "epochs_gained": 1.73,
+      "worth": 1.168
+     }
+    ]
+   }
+  },
+  "F": {
+   "desc": "window 128, 0.13M params, 126k tokens",
+   "params": 125720,
+   "fresh_loss": 4.7783,
+   "modes": {
+    "same windows": [
+     {
+      "E": 1.0,
+      "loss": 4.7783,
+      "excess": 0.0,
+      "lr": 0.013,
+      "n": 5,
+      "edge": false
+     },
+     {
+      "E": 2.0,
+      "loss": 4.8892,
+      "excess": 0.1109,
+      "lr": 0.0092,
+      "n": 5,
+      "edge": false
+     },
+     {
+      "E": 4.0,
+      "loss": 5.11308,
+      "excess": 0.3348,
+      "lr": 0.0054,
+      "n": 5,
+      "edge": false
+     },
+     {
+      "E": 8.0,
+      "loss": 5.53631,
+      "excess": 0.758,
+      "lr": 0.003,
+      "n": 5,
+      "edge": false
+     },
+     {
+      "E": 12.0,
+      "loss": 5.76914,
+      "excess": 0.9908,
+      "lr": 0.0017,
+      "n": 5,
+      "edge": false
+     }
+    ],
+    "new cut each epoch": [
+     {
+      "E": 2.0,
+      "loss": 4.88471,
+      "excess": 0.1064,
+      "lr": 0.0092,
+      "n": 5,
+      "edge": false,
+      "same_cost_epochs": 1.94,
+      "epochs_gained": 0.06,
+      "worth": 1.028
+     },
+     {
+      "E": 4.0,
+      "loss": 5.09423,
+      "excess": 0.3159,
+      "lr": 0.0054,
+      "n": 5,
+      "edge": false,
+      "same_cost_epochs": 3.77,
+      "epochs_gained": 0.23,
+      "worth": 1.06
+     },
+     {
+      "E": 8.0,
+      "loss": 5.46469,
+      "excess": 0.6864,
+      "lr": 0.003,
+      "n": 5,
+      "edge": false,
+      "same_cost_epochs": 7.11,
+      "epochs_gained": 0.89,
+      "worth": 1.124
+     },
+     {
+      "E": 12.0,
+      "loss": 5.67057,
+      "excess": 0.8923,
+      "lr": 0.002404,
+      "n": 5,
+      "edge": false,
+      "same_cost_epochs": 10.11,
+      "epochs_gained": 1.89,
+      "worth": 1.187
+     }
+    ]
+   }
+  },
+  "B": {
+   "desc": "window 128, 0.18M params, 1M tokens",
+   "params": 181680,
+   "fresh_loss": 4.26405,
+   "modes": {
+    "same windows": [
+     {
+      "E": 1.0,
+      "loss": 4.26405,
+      "excess": 0.0,
+      "lr": 0.0068,
+      "n": 8,
+      "edge": false
+     },
+     {
+      "E": 2.0,
+      "loss": 4.30536,
+      "excess": 0.0413,
+      "lr": 0.0136,
+      "n": 8,
+      "edge": false
+     },
+     {
+      "E": 4.0,
+      "loss": 4.39559,
+      "excess": 0.1315,
+      "lr": 0.0136,
+      "n": 8,
+      "edge": false
+     },
+     {
+      "E": 8.0,
+      "loss": 4.67071,
+      "excess": 0.4067,
+      "lr": 0.0034,
+      "n": 9,
+      "edge": false
+     },
+     {
+      "E": 16.0,
+      "loss": 5.15897,
+      "excess": 0.8949,
+      "lr": 0.001202,
+      "n": 9,
+      "edge": false
+     },
+     {
+      "E": 40.0,
+      "loss": 5.75455,
+      "excess": 1.4905,
+      "lr": 0.000601,
+      "n": 7,
+      "edge": true
+     }
+    ],
+    "new cut each epoch": [
+     {
+      "E": 4.0,
+      "loss": 4.38015,
+      "excess": 0.1161,
+      "lr": 0.008267,
+      "n": 5,
+      "edge": false,
+      "same_cost_epochs": 3.55,
+      "epochs_gained": 0.45,
+      "worth": 1.126
+     },
+     {
+      "E": 8.0,
+      "loss": 4.55446,
+      "excess": 0.2904,
+      "lr": 0.004161,
+      "n": 5,
+      "edge": false,
+      "same_cost_epochs": 5.97,
+      "epochs_gained": 2.03,
+      "worth": 1.34
+     },
+     {
+      "E": 16.0,
+      "loss": 4.86381,
+      "excess": 0.5998,
+      "lr": 0.002242,
+      "n": 8,
+      "edge": false,
+      "same_cost_epochs": 10.52,
+      "epochs_gained": 5.48,
+      "worth": 1.52
+     }
+    ]
+   }
+  },
+  "C": {
+   "desc": "window 128, 0.29M params, 1M tokens",
+   "params": 291360,
+   "fresh_loss": 4.1474,
+   "modes": {
+    "same windows": [
+     {
+      "E": 1.0,
+      "loss": 4.1474,
+      "excess": 0.0,
+      "lr": 0.005657,
+      "n": 13,
+      "edge": false
+     },
+     {
+      "E": 2.0,
+      "loss": 4.1809,
+      "excess": 0.0335,
+      "lr": 0.008,
+      "n": 8,
+      "edge": false
+     },
+     {
+      "E": 4.0,
+      "loss": 4.29814,
+      "excess": 0.1507,
+      "lr": 0.005657,
+      "n": 13,
+      "edge": false
+     },
+     {
+      "E": 8.0,
+      "loss": 4.71945,
+      "excess": 0.572,
+      "lr": 0.002,
+      "n": 14,
+      "edge": false
+     },
+     {
+      "E": 16.0,
+      "loss": 5.19296,
+      "excess": 1.0456,
+      "lr": 0.000707,
+      "n": 10,
+      "edge": false
+     },
+     {
+      "E": 40.0,
+      "loss": 5.75202,
+      "excess": 1.6046,
+      "lr": 0.0005,
+      "n": 7,
+      "edge": true
+     }
+    ],
+    "new cut each epoch": [
+     {
+      "E": 4.0,
+      "loss": 4.27227,
+      "excess": 0.1249,
+      "lr": 0.006344,
+      "n": 5,
+      "edge": false,
+      "same_cost_epochs": 3.43,
+      "epochs_gained": 0.57,
+      "worth": 1.165
+     },
+     {
+      "E": 8.0,
+      "loss": 4.51404,
+      "excess": 0.3666,
+      "lr": 0.006934,
+      "n": 8,
+      "edge": false,
+      "same_cost_epochs": 5.71,
+      "epochs_gained": 2.29,
+      "worth": 1.402
+     },
+     {
+      "E": 16.0,
+      "loss": 4.87149,
+      "excess": 0.7241,
+      "lr": 0.001583,
+      "n": 8,
+      "edge": false,
+      "same_cost_epochs": 9.99,
+      "epochs_gained": 6.01,
+      "worth": 1.601
+     }
+    ]
+   }
+  }
+ },
+ "n_rows": 435,
+ "weight_decay": {
+  "E8 same windows": {
+   "0": {
+    "loss": 5.54854,
+    "lr": 0.002573
+   },
+   "1": {
+    "loss": 5.54028,
+    "lr": 0.002573
+   },
+   "3": {
+    "loss": 5.529,
+    "lr": 0.002573
+   },
+   "10": {
+    "loss": 5.49145,
+    "lr": 0.002573
+   },
+   "30": {
+    "loss": 5.48174,
+    "lr": 0.002573
+   },
+   "100": {
+    "loss": 5.48355,
+    "lr": 0.002573
+   }
+  },
+  "E8 new cut each epoch": {
+   "0": {
+    "loss": 5.47337,
+    "lr": 0.003138
+   },
+   "1": {
+    "loss": 5.47361,
+    "lr": 0.003138
+   },
+   "3": {
+    "loss": 5.47078,
+    "lr": 0.003138
+   },
+   "10": {
+    "loss": 5.46765,
+    "lr": 0.003138
+   },
+   "30": {
+    "loss": 5.47506,
+    "lr": 0.003138
+   },
+   "100": {
+    "loss": 5.48013,
+    "lr": 0.003138
+   }
+  },
+  "E12 same windows": {
+   "0": {
+    "loss": 5.79619,
+    "lr": 0.001705
+   },
+   "1": {
+    "loss": 5.78785,
+    "lr": 0.001705
+   },
+   "3": {
+    "loss": 5.76175,
+    "lr": 0.001705
+   },
+   "10": {
+    "loss": 5.70606,
+    "lr": 0.002411
+   },
+   "30": {
+    "loss": 5.69043,
+    "lr": 0.002411
+   },
+   "100": {
+    "loss": 5.69126,
+    "lr": 0.002411
+   }
+  },
+  "E12 new cut each epoch": {
+   "0": {
+    "loss": 5.68918,
+    "lr": 0.001808
+   },
+   "1": {
+    "loss": 5.68766,
+    "lr": 0.001808
+   },
+   "3": {
+    "loss": 5.68669,
+    "lr": 0.001808
+   },
+   "10": {
+    "loss": 5.68695,
+    "lr": 0.001808
+   },
+   "30": {
+    "loss": 5.69601,
+    "lr": 0.002557
+   },
+   "100": {
+    "loss": 5.69454,
+    "lr": 0.001808
+   }
+  }
+ }
+}

@@ -1,0 +1,2 @@
+{"tag": "chk_A_E4_ns", "args": {"data": "fineweb_v1024", "d": 40, "layers": 2, "heads": 2, "qk_norm": 1, "seq": 64, "batch": 8, "steps": 246, "lr": 0.005371, "unique_tokens": 31488, "repeat_shift": 0, "eval_tokens": 8192, "sched": "cos", "warmup": 0.05}}
+{"tag": "chk_A_E8_sh", "args": {"data": "fineweb_v1024", "d": 40, "layers": 2, "heads": 2, "qk_norm": 1, "seq": 64, "batch": 8, "steps": 246, "lr": 0.003138, "unique_tokens": 15744, "repeat_shift": 1, "eval_tokens": 8192, "sched": "cos", "warmup": 0.05}}
